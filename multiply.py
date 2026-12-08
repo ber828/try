@@ -1,2 +1,3 @@
 m = 20 * 10
-print(m)
+n = 60 * 0.1
+print(m*n)
