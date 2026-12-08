@@ -1,3 +1,4 @@
 u = 66 / 11
 v = u / 2
-print(v)
+e = v / 3
+print(e)
